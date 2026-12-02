@@ -82,6 +82,7 @@ li {
   color: white;
   list-style: none;
   text-decoration: none;
+  border-bottom: 2px solid transparent; /* Reserverar plats så menypunkten inte hoppar */
 }
 /* Navigering: A är taggen som innehåller länken */
  .navLink:hover {
